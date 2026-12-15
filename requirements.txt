@@ -1,3 +1,2 @@
-# Install Zensical for the first local preview.
-# Pin the installed version after the first successful build.
-zensical
+# Keep local builds and GitHub Actions on the same tested version.
+zensical==0.1.6

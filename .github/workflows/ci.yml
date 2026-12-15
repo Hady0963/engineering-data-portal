@@ -1,4 +1,4 @@
-name: Test and build
+name: Test, build and publish
 
 on:
   push:
@@ -9,6 +9,10 @@ on:
 
 permissions:
   contents: read
+
+concurrency:
+  group: documentation-${{ github.ref }}
+  cancel-in-progress: false
 
 jobs:
   test-and-build:
@@ -29,7 +33,7 @@ jobs:
           cache: pip
 
       - name: Install dependencies
-        run: python -m pip install -r requirements.txt "zensical==0.1.6"
+        run: python -m pip install -r requirements.txt
 
       - name: Run tests
         run: python -m unittest discover -v
@@ -38,7 +42,7 @@ jobs:
         run: python generate_docs.py
 
       - name: Build the documentation website
-        run: zensical build --clean
+        run: python -m zensical build --clean
 
       - name: Save the built website
         uses: actions/upload-artifact@v7
@@ -47,3 +51,31 @@ jobs:
           path: site/
           if-no-files-found: error
           retention-days: 7
+
+      - name: Package the GitHub Pages website
+        if: github.ref == 'refs/heads/main' && github.event_name != 'pull_request'
+        uses: actions/upload-pages-artifact@v5
+        with:
+          path: site/
+
+  deploy:
+    name: Publish to GitHub Pages
+    if: github.ref == 'refs/heads/main' && github.event_name != 'pull_request'
+    needs: test-and-build
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    permissions:
+      contents: read
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+
+    steps:
+      - name: Configure GitHub Pages
+        uses: actions/configure-pages@v6
+
+      - name: Publish the website
+        id: deployment
+        uses: actions/deploy-pages@v5

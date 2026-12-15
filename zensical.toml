@@ -1,5 +1,6 @@
 [project]
 site_name = "Engineering Data Portal"
+site_url = "https://hady0963.github.io/engineering-data-portal/"
 site_description = "A portfolio demo for organizing engineering component data and documentation."
 site_author = "Abdulhady Ghabour"
 docs_dir = "docs"

@@ -29,9 +29,9 @@ Component information can be difficult to use when identifiers, owners and docum
 | Data validation | Reports missing values, duplicate IDs, invalid ID/date/URL formats and extra CSV values in the terminal |
 | Generated component pages | Component overview and 20 detail pages generated from the CSV file |
 | Data quality report | Summary, linked findings, affected records and a breakdown by system |
-| Automated publishing | Planned |
+| Automated publishing | GitHub Actions tests, generates and builds changes; successful main builds publish to GitHub Pages |
 
-The first six milestones establish the local documentation site, the fictional dataset, data validation, generated component documentation and the quality report. The demo dataset produces four deliberate validation findings affecting five records, including both records sharing the duplicate ID. GitHub automation and public deployment are the next milestones.
+The portal combines a fictional dataset, metadata validation, generated component documentation and a linked quality report. The demo dataset produces four deliberate validation findings affecting five records, including both records sharing the duplicate ID. GitHub Actions runs the checks and publishes successful main builds to GitHub Pages.
 
 ## About this demo
 
