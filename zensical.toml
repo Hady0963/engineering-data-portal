@@ -1,0 +1,20 @@
+[project]
+site_name = "Engineering Data Portal"
+site_description = "A portfolio demo for organizing engineering component data and documentation."
+site_author = "Abdulhady Ghabour"
+docs_dir = "docs"
+site_dir = "site"
+nav = [
+    { "Home" = "index.md" },
+    { "Components" = "components/index.md" },
+    { "Data Quality" = "quality/index.md" },
+]
+
+[project.theme]
+language = "en"
+features = ["navigation.top"]
+
+[[project.theme.palette]]
+scheme = "default"
+primary = "teal"
+accent = "cyan"

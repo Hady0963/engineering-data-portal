@@ -1,0 +1,21 @@
+component_id,name,system,owner,document_url,last_reviewed
+CMP-001,Exhaust temperature sensor,Exhaust,Demo Engineer A,https://docs.example.com/DOC-001,2026-11-02
+CMP-002,Air pressure sensor,Scavenge air,Demo Engineer B,https://docs.example.com/DOC-002,2026-11-04
+CMP-003,Cooling water valve,Cooling water,Demo Engineer C,https://docs.example.com/DOC-003,2026-10-12
+CMP-004,Pressure control valve,EGR,Demo Engineer A,https://docs.example.com/DOC-004,2026-11-06
+CMP-005,Air filter,Scavenge air,Demo Engineer B,https://docs.example.com/DOC-005,2026-09-18
+CMP-006,Water temperature sensor,Cooling water,Demo Engineer C,https://docs.example.com/DOC-006,2026-11-10
+CMP-007,Flow sensor,EGR,,https://docs.example.com/DOC-007,2026-11-11
+CMP-008,Exhaust pressure sensor,Exhaust,Demo Engineer A,https://docs.example.com/DOC-008,2026-10-20
+CMP-009,Air temperature sensor,Scavenge air,Demo Engineer B,https://docs.example.com/DOC-009,2026-11-13
+CMP-010,Water flow meter,Cooling water,Demo Engineer C,https://docs.example.com/DOC-010,2026-08-03
+CMP-011,Isolation valve,EGR,Demo Engineer A,https://docs.example.com/DOC-011,2026-11-16
+CMP-012,Pressure transmitter,Scavenge air,Demo Engineer B,https://docs.example.com/DOC-012,2026-11-17
+CMP-013,Water filter,Cooling water,Demo Engineer C,https://docs.example.com/DOC-013,2026-10-06
+CMP-014,Temperature transmitter,Exhaust,Demo Engineer A,https://docs.example.com/DOC-014,2026-02-30
+CMP-004,Bypass valve,EGR,Demo Engineer B,https://docs.example.com/DOC-015,2026-11-20
+CMP-016,Air control valve,Scavenge air,Demo Engineer B,https://docs.example.com/DOC-016,2026-11-23
+CMP-017,Water pressure sensor,Cooling water,Demo Engineer C,https://docs.example.com/DOC-017,2026-11-24
+CMP-018,Control actuator,EGR,Demo Engineer A,,2026-11-25
+CMP-019,Temperature probe,Exhaust,Demo Engineer A,https://docs.example.com/DOC-019,2026-10-29
+CMP-020,Differential pressure sensor,Scavenge air,Demo Engineer B,https://docs.example.com/DOC-020,2026-11-27

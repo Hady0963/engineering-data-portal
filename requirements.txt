@@ -1,0 +1,3 @@
+# Install Zensical for the first local preview.
+# Pin the installed version after the first successful build.
+zensical
